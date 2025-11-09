@@ -1,0 +1,125 @@
+
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: #f3f4f6;
+  color: #333;
+  margin: 0;
+  padding: 20px;
+  transition: all 0.4s ease;
+}
+
+h1, h2 {
+  text-align: center;
+}
+
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.box {
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  flex: 1 1 45%;
+  transition: all 0.3s ease;
+}
+
+h3 {
+  cursor: pointer;
+  color: #f90000;
+  transition: color 0.3s;
+}
+
+h3:hover {
+  color: #ff0101;
+}
+
+button {
+  display: block;
+  margin: 20px auto;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  background-color: #ff0000;
+  color: white;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background-color: #ff0707;
+}
+
+
+body.messy {
+  background: linear-gradient(135deg, #ff69b4, #00ffff, #ffff00);
+  color: #111;
+  font-family: "Comic Neue", cursive;
+  transform: rotate(-1deg);
+}
+
+body.messy .box {
+  background: repeating-linear-gradient(
+    45deg,
+    #ff6347,
+    #ff6347 10px,
+    #32cd32 10px,
+    #32cd32 20px
+  );
+  color: white;
+  border: 4px dashed #000;
+  transform: rotate(2deg) scale(1.05);
+  box-shadow: 8px 8px 0px #00000055;
+  text-shadow: 1px 1px 2px black;
+  animation: wiggle 0.3s infinite alternate;
+}
+
+body.messy h3 {
+  color: #000;
+  font-size: 26px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  background: yellow;
+  display: inline-block;
+  padding: 3px 8px;
+  transform: rotate(-3deg);
+}
+
+body.messy button {
+  background-color: #00ff7f;
+  color: #000;
+  border: 3px dotted #ff00ff;
+  font-size: 18px;
+  transform: rotate(1deg);
+  box-shadow: 4px 4px 0 #000;
+}
+
+@keyframes wiggle {
+  from { transform: rotate(1deg); }
+  to { transform: rotate(-1deg); }
+}
+
+@media (max-width: 1023px) {
+  .box {
+    flex: 1 1 100%;
+  }
+}
+
+@media (max-width: 599px) {
+  body {
+    padding: 10px;
+  }
+  button {
+    width: 100%;
+    font-size: 18px;
+  }
+  h3 {
+    font-size: 22px;
+  }
+}
